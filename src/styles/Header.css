@@ -1,0 +1,46 @@
+.topbar {
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  display: flex;
+  height: 62px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  border-bottom: 1px solid #ecebf1;
+  background: #fffffff2;
+  backdrop-filter: blur(12px);
+}
+
+.topbar-left, .topbar-actions, .breadcrumbs { display: flex; align-items: center; }
+.topbar-left { gap: 12px; }
+.breadcrumbs { gap: 10px; color: #9291a2; font-size: 11px; }
+.breadcrumbs strong { color: #37364a; font-weight: 600; }
+.breadcrumb-slash { color: #d3d1db; }
+.topbar-actions { gap: 14px; }
+.mobile-menu-button { display: none; width: 32px; height: 32px; place-items: center; border: 0; border-radius: 6px; background: transparent; color: #757488; cursor: pointer; }
+.mobile-menu-button:hover { background: #f1f0f6; }
+.topbar-search { display: flex; height: 32px; align-items: center; gap: 8px; padding: 0 8px; border: 1px solid #eeedf2; border-radius: 6px; background: #fff; color: #9392a2; cursor: pointer; }
+.topbar-search span { font-size: 10px; }
+kbd { padding: 2px 4px; border: 1px solid #e8e7ed; border-radius: 4px; background: #fafafd; color: #9695a4; font-family: inherit; font-size: 8px; white-space: nowrap; }
+.notification-button { width: 30px; height: 30px; }
+.notification-dot { position: absolute; top: 5px; right: 6px; width: 6px; height: 6px; border: 1px solid #fff; border-radius: 50%; background: #f0737c; }
+.header-create-button { display: inline-flex; height: 34px; align-items: center; gap: 6px; padding: 0 10px; border: 0; border-radius: 6px; background: #6c5ce7; color: #fff; font-size: 10px; font-weight: 600; cursor: pointer; }
+.header-create-button:hover { background: #5e4ed6; }
+.topbar-divider { height: 22px; border-left: 1px solid #eeedf2; }
+.topbar-avatar { width: 30px; height: 30px; border: 0; }
+
+@media (max-width: 800px) {
+  .topbar { height: 56px; padding: 0 18px; }
+  .mobile-menu-button { display: grid; }
+}
+
+@media (max-width: 560px) {
+  .topbar { padding: 0 12px; }
+  .topbar-actions { gap: 8px; }
+  .topbar-search { width: 32px; justify-content: center; padding: 0; }
+  .topbar-search span, .topbar-search kbd, .header-create-button span { display: none; }
+  .header-create-button { width: 32px; justify-content: center; padding: 0; }
+  .breadcrumbs { gap: 6px; font-size: 10px; }
+  .topbar-divider { display: none; }
+}

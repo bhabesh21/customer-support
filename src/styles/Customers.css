@@ -1,0 +1,58 @@
+.customers-table { min-width: 1130px; }
+.customers-table th { height: 39px; }
+.customers-table td { height: 63px; padding: 8px 12px; border-bottom: 1px solid #f3f2f6; color: #77768a; font-size: 9px; white-space: nowrap; }
+.customers-table tbody tr { cursor: pointer; transition: background .14s; }
+.customers-table tbody tr:hover { background: #faf9ff; }
+.customers-table tbody tr:focus-visible { outline: 2px solid #a89cff; outline-offset: -2px; }
+.customers-table td > a:not(.table-customer) { color: #6d6c80; text-decoration: none; }
+.customers-table td > a:not(.table-customer):hover { color: #6c5ce7; }
+.customers-table .table-customer { text-decoration: none; }
+.customers-table .table-customer strong { color: #4e4d61; font-size: 9px; font-weight: 550; }
+.customer-count { display: inline-grid; min-width: 23px; height: 21px; place-items: center; padding: 0 5px; border-radius: 6px; background: #f2f1f6; color: #737286; font-size: 9px; }
+.count-open { background: #f0edff; color: #6b5cda; }
+.table-open-link { margin: auto; }
+
+.customer-profile-hero { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 21px 23px; }
+.profile-hero-main { display: flex; align-items: center; gap: 14px; }
+.profile-hero-main .avatar { width: 54px; height: 54px; font-size: 14px; }
+.profile-hero-main .eyebrow { margin-bottom: 5px; }
+.profile-hero-main h1 { margin: 0; color: #302f43; font-size: 20px; font-weight: 660; letter-spacing: -.5px; }
+.profile-hero-main p { margin: 5px 0 0; color: #8c8b9b; font-size: 10px; }
+.profile-hero-main p span { padding: 0 4px; color: #c4c3cd; }
+.profile-actions { display: flex; gap: 8px; }
+.customer-profile-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(245px, .75fr); align-items: start; gap: 14px; }
+.customer-profile-main, .customer-profile-side { display: grid; min-width: 0; gap: 14px; }
+.customer-overview-card, .customer-tickets-card, .customer-history-activity { overflow: hidden; padding: 16px 17px 0; }
+.customer-overview-card .panel-heading, .customer-tickets-card .panel-heading, .customer-history-activity .panel-heading { padding-bottom: 15px; }
+.profile-contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px 20px; padding: 16px 0 18px; border-top: 1px solid #f0eff4; }
+.profile-contact-grid > div { display: flex; min-width: 0; align-items: center; gap: 9px; color: #9291a2; }
+.profile-contact-grid > div > span { display: grid; min-width: 0; gap: 4px; }
+.profile-contact-grid small { color: #a09fad; font-size: 8px; }
+.profile-contact-grid strong, .profile-contact-grid a { overflow: hidden; color: #5e5d71; font-size: 9px; font-weight: 550; text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+.profile-contact-grid a:hover { color: #6c5ce7; }
+.customer-tickets-card { padding-bottom: 0; }
+.customer-tickets-card .table-scroll { margin: 0 -17px; }
+.customer-tickets-card .panel-link { flex: none; }
+.arrow-forward { transform: rotate(45deg); }
+.customer-profile-side { position: sticky; top: 78px; }
+.customer-numbers { display: grid; grid-template-columns: 1fr 1fr; padding: 17px; }
+.customer-numbers > div { display: grid; gap: 5px; }
+.customer-numbers > div + div { padding-left: 15px; border-left: 1px solid #eeedf2; }
+.customer-numbers strong { color: #36354a; font-size: 22px; font-weight: 650; }
+.customer-numbers span { color: #9695a5; font-size: 9px; }
+.customer-history-activity { padding-bottom: 6px; }
+
+@media (max-width: 850px) {
+  .customer-profile-grid { grid-template-columns: minmax(0, 1fr); }
+  .customer-profile-side { position: static; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); align-items: start; }
+}
+
+@media (max-width: 560px) {
+  .customer-profile-hero { align-items: flex-start; flex-direction: column; padding: 15px; }
+  .profile-hero-main .avatar { width: 45px; height: 45px; }
+  .profile-hero-main h1 { font-size: 17px; }
+  .profile-actions { width: 100%; }
+  .profile-actions > * { flex: 1; }
+  .profile-contact-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .customer-profile-side { grid-template-columns: minmax(0, 1fr); }
+}

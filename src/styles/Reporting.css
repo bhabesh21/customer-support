@@ -1,0 +1,24 @@
+.report-period { height: 34px; background: #fff; }
+.report-chart-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(300px, .9fr); gap: 14px; }
+.report-trend-panel .chart-frame { height: 225px; }
+.priority-chart-panel { min-width: 0; }
+.priority-chart-panel .distribution-content { min-height: 263px; }
+.report-lower-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(300px, .9fr); align-items: start; gap: 14px; }
+.agent-performance, .report-status-panel { min-width: 0; overflow: hidden; padding: 16px 17px; }
+.agent-performance > .panel-heading, .report-status-panel > .panel-heading { padding-bottom: 13px; }
+.performance-table { min-width: 440px; }
+.performance-table th { height: 32px; padding: 0 8px; font-size: 8px; }
+.performance-table td { height: 48px; padding: 6px 8px; border-bottom: 1px solid #f3f2f6; color: #6e6d80; font-size: 9px; white-space: nowrap; }
+.performance-table td:first-child { display: flex; align-items: center; gap: 8px; }
+.performance-table td:first-child strong { color: #4e4d61; font-size: 9px; font-weight: 550; }
+.status-bars { display: grid; gap: 12px; padding: 6px 0 18px; }
+.status-bar-row > div:first-child { display: flex; justify-content: space-between; margin-bottom: 5px; color: #77768a; font-size: 8px; }
+.status-bar-row strong { color: #555468; font-size: 9px; }
+.status-bar-track { height: 5px; overflow: hidden; border-radius: 5px; background: #f1f0f5; }
+.status-bar-track i { display: block; height: 100%; border-radius: 5px; }
+.report-activity { padding-top: 11px; border-top: 1px solid #f0eff4; }
+.report-activity h3 { margin: 0 0 8px; color: #47465a; font-size: 10px; font-weight: 650; }
+
+@media (max-width: 1000px) {
+  .report-chart-grid, .report-lower-grid { grid-template-columns: minmax(0, 1fr); }
+}

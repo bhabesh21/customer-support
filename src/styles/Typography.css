@@ -1,0 +1,283 @@
+body {
+  color: #28273b;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.app-shell {
+  background:
+    radial-gradient(ellipse at 75% 0%, #efedff 0, transparent 34%),
+    #f6f7fc;
+}
+
+.main-area { margin-left: 236px; }
+.page-content { max-width: 1840px; padding: 34px 38px 42px; }
+.page-stack { gap: 24px; }
+.panel {
+  border-color: #e8e8f1;
+  border-radius: 16px;
+  box-shadow: 0 8px 26px rgba(40, 35, 75, .055);
+}
+
+.page-heading-row { min-height: 92px; }
+.page-heading-row h1,
+.dashboard-welcome h1 {
+  font-size: clamp(30px, 2.4vw, 36px);
+  font-weight: 720;
+  letter-spacing: -1.1px;
+  line-height: 1.14;
+}
+
+.page-heading-row p,
+.dashboard-welcome p { color: #77768b; font-size: 15px; }
+.eyebrow { font-size: 11px; }
+.panel-heading h2,
+.list-toolbar-title h2,
+.conversation-heading h2,
+.customer-profile-heading h2 { font-size: 18px; letter-spacing: -.3px; }
+.panel-kicker,
+.modal-eyebrow { font-size: 10px; }
+.page-loading,
+.workspace-loading { font-size: 15px; }
+
+.button-primary,
+.button-secondary,
+.button-danger {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.heading-total { font-size: 13px; }
+.heading-total strong { font-size: 18px; }
+.count-pill { min-width: 25px; height: 23px; font-size: 12px; }
+.panel-link { font-size: 13px; }
+
+.topbar {
+  height: 72px;
+  padding: 0 38px;
+  border-color: #e8e8f1;
+  box-shadow: 0 4px 16px rgba(40, 35, 75, .035);
+}
+
+.breadcrumbs { font-size: 14px; }
+.topbar-search { height: 40px; padding: 0 12px; border-radius: 9px; }
+.topbar-search span { font-size: 13px; }
+.topbar-actions { gap: 16px; }
+.header-create-button { min-width: 0; min-height: 44px; padding: 0 15px; border-radius: 10px; font-size: 14px; }
+.notification-button { width: 40px; height: 40px; }
+kbd { font-size: 11px; }
+
+.sidebar { padding: 24px 14px 16px; }
+.brand { font-size: 21px; }
+.user-copy small { font-size: 12px; }
+.nav-heading { font-size: 10px; }
+.nav-link { min-height: 44px; font-size: 14px; }
+.saved-view { min-height: 40px; font-size: 13px; }
+.nav-badge { font-size: 11px; }
+.user-copy strong { font-size: 13px; }
+
+.dashboard-welcome h1 { font-size: clamp(32px, 2.5vw, 38px); }
+.dashboard-stats { gap: 16px; }
+.stat-card {
+  min-height: 136px;
+  padding: 18px 19px 15px;
+  border-color: #e8e8f1;
+  border-radius: 15px;
+  box-shadow: 0 8px 22px rgba(40, 35, 75, .05);
+}
+.stat-top { color: #6f6e84; font-size: 13px; }
+.stat-icon { width: 34px; height: 34px; border-radius: 10px; }
+.stat-value { margin-top: 9px; font-size: 32px; letter-spacing: -1.2px; }
+.stat-change { font-size: 11px; }
+.stat-foot { margin-top: 9px; font-size: 12px; }
+.chart-panel { min-height: 330px; padding: 21px 22px 18px; }
+.chart-period,
+.report-period { padding: 8px 11px; border-radius: 8px; font-size: 12px; }
+.chart-legend { font-size: 12px; }
+.donut-center strong { font-size: 25px; }
+.donut-center span,
+.distribution-legend > div { font-size: 12px; }
+.distribution-legend strong { font-size: 13px; }
+.recent-tickets-panel,
+.recent-activity-panel { padding-top: 20px; }
+.recent-tickets-panel > .panel-heading,
+.recent-activity-panel > .panel-heading { padding: 0 21px 17px; }
+.activity-live { font-size: 12px; }
+
+.list-toolbar { padding: 20px 22px; }
+.list-toolbar-title h2 { font-size: 18px; }
+.tickets-table th,
+.customers-table th,
+.performance-table th {
+  height: 46px;
+  padding-right: 14px;
+  padding-left: 14px;
+  color: #77768a;
+  font-size: 11px;
+  letter-spacing: .55px;
+}
+.tickets-table td,
+.customers-table td,
+.performance-table td {
+  height: 72px;
+  padding: 11px 14px;
+  font-size: 13px;
+}
+.ticket-id-cell,
+.table-customer > span:last-child,
+.table-agent > span:last-child,
+.table-subject strong,
+.customers-table .table-customer strong,
+.performance-table td:first-child strong { font-size: 13px; }
+.table-subject > span { font-size: 11px; }
+.tickets-table th:first-child,
+.tickets-table td:first-child,
+.customers-table th:first-child,
+.customers-table td:first-child { padding-left: 22px; }
+.avatar-sm { width: 32px; height: 32px; font-size: 10px; }
+.avatar-md { width: 38px; height: 38px; font-size: 11px; }
+.avatar-lg { width: 52px; height: 52px; font-size: 14px; }
+
+.status-badge {
+  height: 28px;
+  padding: 0 2px;
+  border: 0;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 650;
+}
+.status-badge .MuiChip-label { padding: 0 11px; font-size: inherit; }
+.status-open { background: #fff0ed; color: #c85c47; }
+.status-in-progress { background: #efedff; color: #6554c9; }
+.status-waiting-for-customer { background: #fff5e3; color: #a97425; }
+.status-resolved { background: #e9f7ef; color: #37845b; }
+.status-closed { background: #f0f0f4; color: #747383; }
+
+.priority-badge {
+  height: 28px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 650;
+}
+.priority-badge .MuiChip-label { padding: 0 10px 0 5px; font-size: inherit; }
+.priority-badge .MuiChip-icon { margin-left: 8px; }
+.priority-urgent,
+.priority-high { border-color: #f1d5d9; background: #fff5f6; color: #c45161; }
+.priority-medium { border-color: #f2e3c9; background: #fff9ed; color: #a9772b; }
+.priority-low { border-color: #e5e5eb; background: #f8f8fb; color: #727187; }
+.updated-time { color: #727187; font-size: 12px; }
+.row-actions button,
+.table-open-link { width: 34px; height: 34px; border-radius: 8px; }
+.table-empty strong { font-size: 14px; }
+.table-empty span:last-child { font-size: 12px; }
+.pagination { padding: 15px 22px; font-size: 12px; }
+.pagination button { height: 36px; padding: 0 12px; border-radius: 8px; font-size: 12px; }
+
+.ticket-search-field { min-width: 230px; flex: 1 1 230px; }
+.ticket-filter-field { min-width: 140px; flex: 0 1 170px; }
+.ticket-filters .MuiFormControl-root { background: #fff; }
+.ticket-filters .MuiOutlinedInput-root { min-height: 46px; border-radius: 10px; font-size: 13px; }
+.ticket-filters .MuiInputLabel-root { font-size: 13px; }
+.ticket-filters .MuiInputAdornment-root { color: #8d8ba1; }
+.ticket-filters .MuiInputBase-input { font-size: 13px; }
+
+.detail-back-row { font-size: 13px; }
+.ticket-id-kicker { font-size: 12px; }
+.channel-chip { padding: 4px 8px; border-radius: 999px; font-size: 11px; }
+.ticket-created-by { font-size: 13px; }
+.property-select select { font-size: 12px; }
+.resolve-ticket-button { min-height: 36px; border-radius: 8px; font-size: 12px; }
+.conversation-heading h2 { font-size: 19px; }
+.conversation-heading p { font-size: 12px; }
+.conversation-date-divider { font-size: 11px; }
+.message-author { font-size: 13px; }
+.message-author time { font-size: 11px; }
+.message-bubble { padding: 12px 14px; font-size: 14px; }
+.system-event,
+.system-event time { font-size: 11px; }
+.composer-tab { min-height: 34px; font-size: 13px; }
+.reply-composer textarea { min-height: 100px; font-size: 14px; }
+.composer-tools { font-size: 11px; }
+.composer-send { min-height: 40px; padding: 0 13px; border-radius: 9px; font-size: 13px; }
+.attachment-pill { font-size: 12px; }
+.customer-profile-heading h2 { font-size: 18px; }
+.customer-identity h3 { font-size: 15px; }
+.customer-identity > div > span,
+.customer-contact > *,
+.customer-stat-row span { font-size: 12px; }
+.subsection-title h3 { font-size: 13px; }
+.subsection-title a,
+.subsection-title > span,
+.previous-conversation-title { font-size: 12px; }
+.previous-conversation-meta,
+.activity-copy p,
+.activity-copy time,
+.ticket-meta-card > div,
+.ticket-meta-card > div strong,
+.ticket-meta-card > a { font-size: 11px; }
+
+.customers-table .customer-count { min-width: 28px; height: 26px; font-size: 12px; }
+.profile-hero-main p { font-size: 14px; }
+.profile-contact-grid small { font-size: 12px; }
+.profile-contact-grid strong,
+.profile-contact-grid a { font-size: 13px; }
+.customer-numbers span { font-size: 12px; }
+.performance-table th { height: 42px; }
+.performance-table td { height: 58px; }
+.status-bar-row > div:first-child,
+.status-bar-row strong { font-size: 12px; }
+.report-activity h3 { font-size: 14px; }
+
+.ticket-modal,
+.confirm-dialog { border-radius: 18px; }
+.ticket-modal { padding: 28px; }
+.modal-heading h2,
+.confirm-dialog h2 { font-size: 23px; }
+.modal-heading p,
+.confirm-dialog p { font-size: 14px; }
+.form-grid { gap: 16px; }
+.form-grid > .MuiFormControl-root { width: 100%; min-width: 0; }
+.form-grid .form-span { grid-column: 1 / -1; }
+.form-grid .MuiInputBase-root { font-size: 14px; }
+.form-grid .MuiInputLabel-root { font-size: 14px; }
+.ticket-modal .MuiOutlinedInput-input { box-sizing: content-box; }
+.ticket-modal .MuiOutlinedInput-input:focus-visible { outline: none; }
+.form-error { font-size: 13px; }
+.toast { min-height: 52px; border-radius: 12px; font-size: 13px; }
+
+@media (max-width: 800px) {
+  .page-content { padding: 26px 22px 32px; }
+  .topbar { height: 64px; padding: 0 22px; }
+  .main-area { margin-left: 0; }
+}
+
+@media (max-width: 620px) {
+  .page-content { padding: 22px 14px 28px; }
+  .page-stack { gap: 18px; }
+  .topbar { padding: 0 12px; }
+  .topbar-actions { gap: 8px; }
+  .topbar-search { padding: 0; }
+  .page-heading-row { min-height: 0; align-items: flex-start; }
+  .page-heading-row h1,
+  .dashboard-welcome h1 { font-size: 29px; }
+  .page-heading-row p,
+  .dashboard-welcome p { font-size: 14px; }
+  .stat-card { min-height: 122px; padding: 14px 13px 12px; }
+  .stat-top { font-size: 12px; }
+  .stat-value { font-size: 27px; }
+  .stat-foot { font-size: 11px; }
+  .list-toolbar { padding: 16px 14px; }
+  .ticket-filters { gap: 10px; }
+  .ticket-search-field { min-width: 100%; flex-basis: 100%; }
+  .ticket-filter-field { min-width: 0; flex: 1 1 30%; }
+  .ticket-filters .MuiOutlinedInput-root { min-height: 44px; }
+  .pagination { font-size: 11px; }
+  .ticket-modal { padding: 22px 16px; }
+}
+
+@media (max-width: 560px) {
+  .header-create-button { width: 36px; min-width: 36px; padding: 0; }
+}

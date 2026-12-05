@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Customer Support Platform
 
-## Getting Started
+A responsive customer support workspace built with Next.js App Router, React, TypeScript, Material UI, Redux Toolkit, and separate CSS stylesheets. It includes a ticket inbox, customer records, ticket conversations, dashboard analytics, and reporting, all backed by local mock data and browser storage.
 
-First, run the development server:
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Dashboard metrics and charts update from the current ticket data.
+- Search, status/priority/agent filters, saved ticket views, activity sorting, and pagination.
+- Create, edit, and delete tickets, with validation and confirmation dialogs.
+- Ticket conversations support agent replies, internal notes, status/priority changes, and reassignment.
+- Customer profiles show contact information, related tickets, and activity.
+- Reporting includes ticket trends, priority distribution, and agent performance.
+- Redux Toolkit keeps changes in sync across pages; changes persist in `localStorage`.
+- Material UI theme and controls are customized to match Helio, with larger, clearer type across the workspace.
+- Responsive sidebar, tables, ticket views, and customer panels.
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app` — App Router routes, root layout, and global stylesheet entry point.
+- `src/components` — Shared shell, MUI providers/controls, badges, tables, dialogs, conversation, and profile components.
+- `src/components/pages` — Dashboard, ticket inbox/details, customer, and reporting page views.
+- `src/data` — Typed mock tickets, customers, and agents.
+- `src/redux` — Workspace slice, typed store/hooks, provider, and localStorage persistence.
+- `src/styles` — Separate layout, component, page, and typography stylesheets.
+- `src/types` — Shared domain types.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `npm run dev` — start the development server
+- `npm run lint` — run ESLint
+- `npm run build` — create a production build
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The app does not require a backend. To reset browser data to the bundled sample data, clear the `helio-support-workspace-v1` localStorage entry for this site.
