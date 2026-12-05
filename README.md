@@ -1,42 +1,87 @@
 # Customer Support Platform
 
-A responsive customer support workspace built with Next.js App Router, React, TypeScript, Material UI, Redux Toolkit, and separate CSS stylesheets. It includes a ticket inbox, customer records, ticket conversations, dashboard analytics, and reporting, all backed by local mock data and browser storage.
+A modern and responsive Customer Support Platform developed to help support teams manage customer queries, track tickets, and handle customer communication from one place.
 
-## Getting started
+The application is built using Next.js, React, TypeScript, Material UI, and Redux Toolkit. It uses mock data and browser localStorage to manage and maintain application data.
+
+## Getting Started
+
+First, install the project dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open your browser and visit:
 
-## Features
+[http://localhost:3000](http://localhost:3000)
 
-- Dashboard metrics and charts update from the current ticket data.
-- Search, status/priority/agent filters, saved ticket views, activity sorting, and pagination.
-- Create, edit, and delete tickets, with validation and confirmation dialogs.
-- Ticket conversations support agent replies, internal notes, status/priority changes, and reassignment.
-- Customer profiles show contact information, related tickets, and activity.
-- Reporting includes ticket trends, priority distribution, and agent performance.
-- Redux Toolkit keeps changes in sync across pages; changes persist in `localStorage`.
-- Material UI theme and controls are customized to match Helio, with larger, clearer type across the workspace.
-- Responsive sidebar, tables, ticket views, and customer panels.
+## Main Features
 
-## Project structure
+- **Dashboard:** Displays ticket statistics, recent activities, and support performance.
+- **Ticket Management:** Create, update, delete, and manage customer support tickets.
+- **Ticket Inbox:** View all tickets with search, filters, sorting, and pagination.
+- **Agent Assignment:** Assign tickets to support agents and update assignments whenever required.
+- **Ticket Conversations:** View customer messages, send replies, and add internal notes.
+- **Customer Management:** View customer details, contact information, previous tickets, and recent activities.
+- **Reports:** Check ticket trends, priority distribution, and agent performance.
+- **State Management:** Redux Toolkit keeps application data synchronized across different pages.
+- **Data Persistence:** Changes are saved in browser localStorage.
+- **Responsive Design:** Works across desktop, tablet, and mobile devices.
 
-- `src/app` — App Router routes, root layout, and global stylesheet entry point.
-- `src/components` — Shared shell, MUI providers/controls, badges, tables, dialogs, conversation, and profile components.
-- `src/components/pages` — Dashboard, ticket inbox/details, customer, and reporting page views.
-- `src/data` — Typed mock tickets, customers, and agents.
-- `src/redux` — Workspace slice, typed store/hooks, provider, and localStorage persistence.
-- `src/styles` — Separate layout, component, page, and typography stylesheets.
-- `src/types` — Shared domain types.
+## Technologies Used
 
-## Scripts
+- Next.js (App Router)
+- React.js
+- TypeScript
+- Material UI (MUI)
+- Redux Toolkit
+- CSS
+- Browser localStorage
 
-- `npm run dev` — start the development server
-- `npm run lint` — run ESLint
-- `npm run build` — create a production build
+## Project Structure
 
-The app does not require a backend. To reset browser data to the bundled sample data, clear the `helio-support-workspace-v1` localStorage entry for this site.
+```text
+src/
+├── app/              # Application routes and layout
+├── components/       # Reusable UI components
+│   └── pages/        # Dashboard, tickets, customers and reports
+├── data/             # Sample tickets, customers and agents
+├── redux/            # Redux store and state management
+├── styles/           # Separate CSS stylesheets
+└── types/            # TypeScript interfaces and types
+```
+
+## Available Scripts
+
+```bash
+npm run dev
+npm run lint
+npm run build
+```
+
+- `npm run dev` – Runs the application locally.
+- `npm run lint` – Checks the code for linting issues.
+- `npm run build` – Creates the production build.
+
+## Data Storage
+
+This project currently uses sample data instead of a backend API. Application changes are stored in the browser's localStorage.
+
+To restore the original sample data, clear the following localStorage entry:
+
+```text
+helio-support-workspace-v1
+```
+
+## Project Goal
+
+The main goal of this project is ae
+
+to build a simple and user-friendly support management system where agents can handle customer requests, manage ticket assignments, communicate with customers, and monitor support activities efficiently.
